@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -192,12 +191,14 @@
 
         <section>
             <h2>Code Review</h2>
+
             <p>
-                As part of my CS 499 Computer Science Capstone,
+                As part of my CS-499 Computer Science Capstone,
                 I completed a code review of three projects
                 developed throughout my Computer Science program
                 at Southern New Hampshire University.
             </p>
+
             <p>
                 The review examines the existing functionality
                 of each project, identifies opportunities for
@@ -205,6 +206,7 @@
                 in software design and engineering, algorithms
                 and data structures, and databases.
             </p>
+
             <p>
                 <a href="https://www.youtube.com/watch?v=P6Fexd0RQWA"
                    target="_blank" rel="noopener noreferrer">
@@ -215,30 +217,88 @@
 
         <section>
             <h2>Software Design and Engineering</h2>
-            <h3>CS-465: Travlr Getaways</h3>
+            <h3>CS-465: Enhancing Travlr Getaways</h3>
+
+            <h4>Original Application</h4>
+
             <p>
-                Travlr Getaways is a full stack web application
-                developed using MongoDB, Express, Angular, and Node.js.
-                The application allows customers to browse travel packages
-                and administrators to manage travel information.
+                Travlr Getaways is a full-stack web application
+                originally developed in CS-465: Full Stack Development
+                using MongoDB, Express, Angular, and Node.js (MEAN stack).
+                The application provides a customer-facing website
+                for browsing travel packages and an Angular administrative
+                interface for managing travel information. The backend
+                uses RESTful API endpoints to communicate with the
+                MongoDB database.
             </p>
+
+            <h4>Enhancements</h4>
+
             <p>
-                For this enhancement, I implemented trip deletion,
-                improved input validation, strengthened authorization,
-                and improved error handling and code organization.
-                These enhancements improve the functionality, security,
-                and maintainability of the application.
+                The original application allowed administrators to
+                add and update travel packages but lacked the ability
+                to delete them. I selected this artifact to expand its
+                administrative functionality and improve its overall
+                software design. The enhancements included implementing
+                trip deletion functionality, improving input validation,
+                strengthening authorization, improving error handling,
+                and organizing the code to make it more readable
+                and maintainable.
             </p>
+
+            <h4>Development Process</h4>
+
+            <p>
+                I began by conducting a code review to identify
+                limitations and opportunities for improvement. I
+                implemented a DELETE API endpoint in the Express
+                backend and updated the trip controller to handle
+                deletion requests and communicate with MongoDB.
+                I then updated the Angular data service and
+                administrative interface to support trip deletion,
+                including a confirmation prompt to help prevent
+                accidental deletions.
+            </p>
+
+            <p>
+                I also improved JSON Web Token (JWT) authorization
+                to protect administrative operations, including
+                adding, updating, and deleting travel packages.
+                Input validation, consistent HTTP status codes,
+                and descriptive error messages were incorporated
+                to improve reliability and help users understand
+                unsuccessful requests. I evaluated the enhanced
+                functionality while preserving the original
+                features of the application.
+            </p>
+
+            <h4>Results and Skills Demonstrated</h4>
+
+            <p>
+                The enhanced application supports all four Create,
+                Read, Update, and Delete (CRUD) operations for
+                travel packages. These improvements provide
+                administrators with more complete management
+                functionality while strengthening application
+                security, reliability, and maintainability.
+                This artifact demonstrates my ability to evaluate
+                existing software, integrate frontend and backend
+                components, develop RESTful APIs, and apply
+                secure software engineering practices.
+            </p>
+
             <p>
                 <a href="travlrModuleSeven.zip">
                     Download Original Artifact
                 </a>
             </p>
+
             <p>
                 <a href="travlr.zip">
                     Download Enhanced Artifact
                 </a>
             </p>
+
             <p>
                 <a href="CS-499%20Milestone%20Two.docx">
                     Download Enhancement Narrative
@@ -248,33 +308,106 @@
 
         <section>
             <h2>Algorithms and Data Structures</h2>
-            <h3>CS-300: ABCU Course Advising</h3>
+            <h3>CS-300: Enhancing the ABCU Course Advising Application</h3>
+
+            <h4>Original Application</h4>
+
             <p>
-                The ABCU Course Advising program is a C++ application
-                that uses a hash table to store, organize, and retrieve
-                course information. The program allows users to display
-                a sorted course list and search for individual courses
-                and their prerequisites.
+                The ABCU Course Advising application was originally
+                developed in CS-300: Data Structures and Algorithms
+                using C++. The application uses a hash table to
+                store, organize, and retrieve course information
+                loaded from a CSV file. Users can display a sorted
+                list of available courses and search for individual
+                courses to view their descriptions and prerequisites.
             </p>
+
+            <h4>Enhancements</h4>
+
             <p>
-                For this enhancement, I implemented a directed
-                prerequisite graph, topological sorting, circular
-                dependency detection, and prerequisite validation.
-                I also improved input validation, error handling,
-                and code organization. These enhancements improve
-                the reliability, functionality, and efficiency
-                of the application.
+                Although the original application could display
+                course prerequisites, it did not provide a method
+                for determining a valid course completion order
+                or identifying circular prerequisite relationships.
+                I selected this artifact to demonstrate how
+                additional data structures and algorithms could
+                improve an existing application. The enhancements
+                included implementing a directed prerequisite graph,
+                topological sorting, circular dependency detection,
+                missing prerequisite validation, duplicate course
+                detection, and improved input validation.
             </p>
+
+            <h4>Development Process</h4>
+
+            <p>
+                I began by reviewing the original hash table
+                implementation and identifying how course
+                prerequisite relationships could be represented
+                more effectively. I preserved the existing hash
+                table and introduced a directed graph using
+                adjacency lists to represent relationships
+                between courses and their prerequisites.
+            </p>
+
+            <p>
+                I implemented Kahn's topological sorting algorithm
+                to generate a valid course completion order.
+                The algorithm also identifies circular dependencies
+                when a valid ordering cannot be produced because
+                of a cycle. Additional validation was implemented
+                to identify missing prerequisites and duplicate
+                course identifiers. I also improved CSV file
+                processing, user input handling, error messages,
+                and code documentation to strengthen the
+                reliability and maintainability of the application.
+            </p>
+
+            <p>
+                The enhancement was evaluated using course data
+                containing prerequisite relationships and invalid
+                dependency scenarios. These scenarios helped
+                evaluate the application's ability to identify
+                dependency problems and generate valid course
+                sequences while preserving the original course
+                lookup and listing functionality.
+            </p>
+
+            <h4>Results and Skills Demonstrated</h4>
+
+            <p>
+                The enhanced application provides more useful
+                academic planning functionality by identifying
+                invalid prerequisite relationships and generating
+                a valid course completion order when one exists.
+                Kahn's topological sorting algorithm operates
+                with a time complexity of O(V + E), where V
+                represents the number of courses and E represents
+                the prerequisite relationships.
+            </p>
+
+            <p>
+                Combining a hash table with a directed graph
+                demonstrates how different data structures can
+                be used together to address different application
+                requirements. This artifact demonstrates my
+                understanding of algorithm efficiency, graph
+                traversal, dependency management, defensive
+                programming, and software design trade-offs.
+            </p>
+
             <p>
                 <a href="CS300ProjectOriginal.zip">
                     Download Original Artifact
                 </a>
             </p>
+
             <p>
                 <a href="CS300Project.zip">
                     Download Enhanced Artifact
                 </a>
             </p>
+
             <p>
                 <a href="CS-499%20Milestone%20Three.docx">
                     Download Enhancement Narrative
@@ -284,37 +417,122 @@
 
         <section>
             <h2>Databases</h2>
-            <h3>CS-340: Grazioso Salvare Animal Rescue Dashboard</h3>
+            <h3>CS-340: Enhancing the Grazioso Salvare Animal Rescue Dashboard</h3>
+
+            <h4>Original Application</h4>
+
             <p>
-                The Animal Rescue Dashboard is a database-driven
-                application developed using Python, Dash, and MongoDB.
-                The application allows users to filter, analyze,
-                and visualize animal shelter data to identify
-                potential rescue candidates.
+                The Grazioso Salvare Animal Rescue Dashboard was
+                originally developed in CS-340: Advanced Programming
+                Concepts using Python, Dash, and MongoDB.
+                The application provides an interactive dashboard
+                that allows users to filter, analyze, and visualize
+                animal shelter data to identify potential rescue
+                candidates. A Python CRUD module manages communication
+                between the application and the MongoDB database.
             </p>
+
+            <h4>Enhancements</h4>
+
             <p>
-                For this enhancement, I implemented advanced filtering,
-                database indexing, pagination, aggregation, and
-                improved error handling. These enhancements improve
-                database performance, application functionality,
-                reliability, and usability.
+                The original application provided database querying
+                and visualization functionality but had opportunities
+                for improvement in query flexibility, performance,
+                and scalability. I selected this artifact to
+                demonstrate my ability to optimize database-driven
+                applications and improve how data is retrieved,
+                processed, and presented to users.
             </p>
+
             <p>
-                During performance testing, database indexing reduced
-                the number of documents examined from 10,000 to 249
-                for a specific filtered query, representing a
-                97.5% reduction.
+                The enhancements included advanced filtering,
+                database indexing, database-level pagination,
+                sorting, aggregation, improved error handling,
+                and more flexible database connection configuration.
+                These improvements allow users to interact with
+                animal shelter data more efficiently while reducing
+                unnecessary database operations.
             </p>
+
+            <h4>Development Process</h4>
+
+            <p>
+                I began by reviewing the original Python CRUD
+                module, dashboard functionality, and MongoDB
+                queries. I also resolved local development
+                environment issues before implementing the
+                planned enhancements.
+            </p>
+
+            <p>
+                I expanded the dashboard's filtering capabilities
+                to allow users to combine rescue categories with
+                additional criteria, including animal type, breed,
+                and age. I implemented MongoDB indexes to improve
+                query performance and database-level pagination
+                to retrieve smaller groups of records instead of
+                loading all matching documents at once.
+                Aggregation operations were incorporated to
+                support data analysis and dashboard visualizations.
+            </p>
+
+            <p>
+                I improved database connection configuration
+                and error handling to strengthen application
+                reliability and reduce the risks associated
+                with hard-coded credentials. After implementing
+                the enhancements, I tested filtering, pagination,
+                sorting, aggregation, and database operations.
+                I also compared indexed and non-indexed query
+                performance using MongoDB execution statistics
+                to evaluate the effectiveness of the database
+                optimization.
+            </p>
+
+            <h4>Results and Skills Demonstrated</h4>
+
+            <p>
+                Performance testing was conducted using a dataset
+                containing 10,000 animal shelter records. For a
+                specific filtered query, database indexing reduced
+                the number of documents examined from 10,000
+                to 249, representing a 97.5% reduction.
+                Average query execution time decreased from
+                11.2 milliseconds to 1.6 milliseconds, representing
+                an approximately 85.7% reduction under the
+                tested conditions.
+            </p>
+
+            <p>
+                Database-level pagination also allowed the
+                application to retrieve 25 records per page,
+                reducing the amount of data returned for
+                each page request. These improvements demonstrate
+                how database design and optimization techniques
+                can improve application efficiency, scalability,
+                and usability.
+            </p>
+
+            <p>
+                This artifact demonstrates my ability to develop
+                database-driven applications, construct advanced
+                queries, implement database indexes, evaluate
+                query performance, and apply data management
+                practices to solve practical problems.
+            </p>
+
             <p>
                 <a href="CS-340%20Project%20Two.zip">
                     Download Original Artifact
                 </a>
             </p>
+
             <p>
                 <a href="CS-340%20Project%20Enhancement.zip">
                     Download Enhanced Artifact
                 </a>
             </p>
+
             <p>
                 <a href="CS-499%20Milestone%20Four.docx">
                     Download Enhancement Narrative
